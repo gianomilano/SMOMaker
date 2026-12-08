@@ -2,6 +2,8 @@
 
 Build your own levels in Super Mario Odyssey. Blocks, over 1000 parts from all the kingdoms, switches, moons, bosses. Then hit Play and run it. You can share your level online with a code and play what others built.
 
+See maps other people published on Discord: https://discord.gg/xf7G8BMd29
+
 This is the open beta, so some stuff can still break. Tell us on Discord when it does.
 
 Join the Discord to show your levels, find maps from others, post bugs and crash logs or ask for help: https://discord.gg/xf7G8BMd29
